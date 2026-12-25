@@ -1,7 +1,28 @@
-# Christmas Tree
+# 🎄 Christmas Tree
 
-粉金星河 3D 圣诞树。点击 Merry Christmas 点灯，拖动旋转，双指或滚轮缩放。无法运行 WebGL 时显示轻量贺卡。
+> 粉金星河 3D 圣诞树。圣诞老人可能迟到，这棵树不会。
 
-直接打开 public/index.html 即可使用。Three.js、OrbitControls、后处理与首屏图像已内嵌，无需安装依赖。
+`🌌 3D` · `📦 单文件` · `🪄 零依赖` · `☕ 不用等 npm install`
 
-Cloudflare Pages 使用 main 分支，输出目录为 public，无需构建。
+## 🚀 打开方式
+
+直接打开 [`public/index.html`](public/index.html)。
+
+不用安装，不用构建，连“再等五秒”都不用。WebGL 不支持时会自动切换轻量贺卡——不是翻车，只是圣诞树开了省电模式。
+
+## 🎮 怎么玩
+
+- 🎄 点 `Merry Christmas`：点灯，氛围组正式上班
+- 🪐 拖动：转着看，反正它不赶时间
+- 🔍 滚轮 / 双指：放大缩小，注意别撞树
+- 🔄 右下角按钮：一键让灯光演出返场
+
+## 🧩 技术小抄
+
+Three.js + WebGL，所有资源塞进一个 HTML。没有后台，所以后台不会背锅。
+
+Cloudflare Pages · `main` 分支 · 输出 `public` · 无需构建
+
+> 祝你不止圣诞快乐。
+>
+> 如果快乐太抽象，就先点这棵树。🎁
